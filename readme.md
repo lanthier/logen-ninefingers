@@ -6,13 +6,13 @@ You have to be realistic about these things.
 
 ## What he does
 
-- **Mention him** — Tag him. He'll respond. Simple as that.
-- **Topic detection** — He listens for certain words. You set which ones. When he hears them, he can reply even if you didn't call his name.
-- **POE API** — That's what does the thinking. Don't ask me how. It works.
-- **Memory** — Another bit of witchery prunes the talk down to what matters. What's worth keeping for later gets kept. The rest gets left behind. Same as a man ought to do with his past.
-- **Short-term** — Last five messages per channel, stripped to the vital bits. No point carrying more than you need.
-- **Long-term** — Per channel, he keeps a summary of what actually mattered. So he remembers.
-- **Your topics** — You can add your own trigger words and tell him how to act when he hears them. Edit a file. It's in the list below.
+- **Mention him**: Tag him. He'll respond. Simple as that.
+- **Topic detection**: He listens for certain words. You set which ones. When he hears them, he can reply even if you didn't call his name.
+- **POE API**: That's what does the thinking. Don't ask me how. It works.
+- **Memory**: Another bit of witchery prunes the talk down to what matters. What's worth keeping for later gets kept. The rest gets left behind. Same as a man ought to do with his past.
+- **Short-term**: Last five messages per channel, stripped to the vital bits. No point carrying more than you need.
+- **Long-term**: Per channel, he keeps a summary of what actually mattered. So he remembers.
+- **Your topics**: You can add your own trigger words and tell him how to act when he hears them. Edit a file. It's in the list below.
 
 ## Getting him running
 

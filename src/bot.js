@@ -113,7 +113,7 @@ async function generateResponse(channelId, userId, userMessage, context = null, 
     });
   }
   
-  // Add if topic is of interest to Logen Nine Fingers
+  // Add if topic is of interest to Logen Ninefingers
   if (context) {
     messages.push({
       role: 'system',
