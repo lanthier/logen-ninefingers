@@ -127,27 +127,6 @@ export function updateRecentMessagesContent(channelId, messages) {
 }
 
 /**
- * Store a long-term memory (generic key; use setLongTermForUser for user-scoped memories)
- * @param {string} key - Memory key (e.g. 'user:123:critical')
- * @param {string} value - Memory value
- * @param {string} [scope] - Optional scope
- */
-export function setLongTerm(key, value, scope = null) {
-  if (!db) initDb();
-
-  const userId = key.startsWith('user:') ? key.split(':')[1] || null : null;
-  db.prepare(`
-    INSERT INTO long_term_memories (key, user_id, value, scope, updated_at)
-    VALUES (?, ?, ?, ?, strftime('%s', 'now'))
-    ON CONFLICT(key) DO UPDATE SET
-      user_id = COALESCE(excluded.user_id, user_id),
-      value = excluded.value,
-      scope = COALESCE(excluded.scope, scope),
-      updated_at = strftime('%s', 'now')
-  `).run(key, userId, value, scope);
-}
-
-/**
  * Store a long-term memory for a specific user (indexed by user for retrieval)
  * @param {string} userId - Discord user ID
  * @param {string} keySuffix - Key suffix (e.g. 'critical')
